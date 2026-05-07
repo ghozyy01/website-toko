@@ -1,0 +1,174 @@
+/* ============================================
+   FOOTER - Premium Design
+   ============================================ */
+
+.footer {
+  background: #0f1419;
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: 0;
+  padding: 0;
+}
+
+.footer .container {
+  padding: 48px 20px 24px;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 32px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.footer-logo-icon {
+  font-size: 1.4rem;
+}
+
+.footer-logo-accent {
+  color: #ffc107;
+}
+
+.footer-desc {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.7;
+  max-width: 320px;
+}
+
+.footer-links h4 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer-links ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links li a,
+.footer-links li span {
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: all 0.3s ease;
+}
+
+.footer-links li a:hover {
+  color: #ffc107;
+  padding-left: 4px;
+}
+
+.footer-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin-bottom: 20px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 0.83rem;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-user-badge {
+  background: rgba(255, 193, 7, 0.1);
+  color: #ffc107;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  border: 1px solid rgba(255, 193, 7, 0.2);
+}
+
+.footer-user-badge strong {
+  color: #ffd54f;
+}
+
+/* Social Links in Contact Section */
+.footer-social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: all 0.3s ease;
+}
+
+.footer-social-link:hover {
+  color: #ffc107;
+  padding-left: 4px;
+}
+
+.footer-social-link svg {
+  flex-shrink: 0;
+}
+
+/* Social Icons in Footer Bottom */
+.footer-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.5);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-social-icon:hover {
+  transform: translateY(-2px);
+  border-color: transparent;
+}
+
+.footer-social-icon[title="WhatsApp"]:hover {
+  background: #25D366;
+  color: white;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.35);
+}
+
+.footer-social-icon[title="Instagram"]:hover {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  color: white;
+  box-shadow: 0 4px 15px rgba(225, 48, 108, 0.35);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
